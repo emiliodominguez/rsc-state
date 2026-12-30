@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.0.1
+
+### Patch Changes
+
+- Update the development dependencies, which clears every known advisory in the toolchain. No changes to the library.
+
 ## 2.0.0
 
 ### Major Changes
